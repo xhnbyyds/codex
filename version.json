@@ -1,1 +1,31 @@
-{"versionCode":164,"versionName":"0.7.02","downloadUrl":"https://github.com/xhnbyyds/codex/releases/download/v0.7.02/Codex-New-0.7.02-arm64.apk","sha256":"682b5adc3d921c87a4ba8c5dc9a35b71a287787c8afa341297693d8f060d64c7","forceUpdate":false,"minVersionCode":0,"releaseNotes":""}
+{
+  "versionCode": 167,
+  "versionName": "0.7.05",
+  "downloadUrl": "https://github.com/xhnbyyds/codex/releases/download/v0.7.05/Codex-New-0.7.05-arm64.apk",
+  "notes": "0.7.05\n· 官方引擎生成文件统一保存到工作目录，并显示为文件卡和图片卡。\n\n0.7.04\n· 官方引擎生成的截图和图片单独显示为图片卡，点开可看大图。\n· 切换对话更流畅。\n\n0.7.03\n· 官方引擎思考过程实时显示，可展开或收起。\n· 公告改为在线更新，打开软件即可获取最新内容。",
+  "releases": [
+    {
+      "version": "0.7.05",
+      "notes": [
+        "官方引擎生成文件统一保存到工作目录，并显示为文件卡和图片卡。"
+      ]
+    },
+    {
+      "version": "0.7.04",
+      "notes": [
+        "官方引擎生成的截图和图片单独显示为图片卡，点开可看大图。",
+        "切换对话更流畅。"
+      ]
+    },
+    {
+      "version": "0.7.03",
+      "notes": [
+        "官方引擎思考过程实时显示，可展开或收起。",
+        "公告改为在线更新，打开软件即可获取最新内容。"
+      ]
+    }
+  ],
+  "forceUpdate": false,
+  "minVersionCode": 0,
+  "sha256": "fa40be0ccbed0d942987197fb5ffc8401add039a4eaceb97e2f118f5719e2160"
+}
