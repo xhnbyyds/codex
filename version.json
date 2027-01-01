@@ -1,32 +1,21 @@
 {
-  "versionCode": 181,
-  "versionName": "0.7.19",
-  "downloadUrl": "https://github.com/xhnbyyds/codex/releases/download/v0.7.19/Codex-New-0.7.19-arm64.apk",
-  "notes": "0.7.19\n· 内置技能全面拓展：新增做游戏、文档处理、浏览器与网页、文件处理、测试验证、打包发布，写代码等技能正文升级为详细步骤、避坑与检查清单，命中才注入。\n· 插件可携带工具与主题：manifest 的 tools 供模型经现有 shell 调用，theme.accent 可切换主题色，插件页开关控制。\n\n0.7.18\n· 插件可携带常驻指令：插件包里的 prompt.md 装好后每轮自动生效，单聊、多代理对话、子代理与官方 CLI 引擎都适用；插件页有开关，修改 prompt.md 下一条消息生效。\n· 没有 prompt.md 的插件保持仅预览；未安装插件时行为与此前一致。\n\n0.7.17\n· 运行时覆盖按规范修正：工作区 .codex-new/overrides.json 支持 systemPromptAppend、systemPromptAppendFile、permissionMode、rootEnabled、dangerBlocklist、pinnedSkills、skillBodyCap，字段可选、缺省保持原行为，文件需自行创建、应用不预置。\n· 追加提示词同时作用于内置引擎、多代理对话、子代理与官方 CLI 引擎；固定技能始终注入，权限与 Root/Shizuku 拦截可由配置覆盖。",
+  "versionCode": 182,
+  "versionName": "0.7.20",
+  "downloadUrl": "https://github.com/xhnbyyds/codex/releases/download/v0.7.20/Codex-New-0.7.20-arm64.apk",
+  "notes": "0.7.20\n· 公告改为直接显示本版本说明，不再在线读取公告文件；每版第一次打开弹一次，菜单「本版公告」可随时重看。\n· 生成更流畅：去掉最开始底部写入中/思考提示，写入文件批量刷新；生成中刷新降频去重，长回答不再拖慢生成后滑动。\n· 对话里说「开启子代理协作」或「开启代理」自动打开子代理协作（关闭同理），本轮即生效。\n· 子代理对话可见：子代理带主对话近况干活，生成中的话实时进协作记录页；协作页只在真变化时刷新，不再掉帧。\n· 子代理死机自动重试：长时间无响应自动中止并单独重试（最多两次），工具卡住超时处理，不拖累其他子代理。",
   "releases": [
     {
-      "version": "0.7.19",
+      "version": "0.7.20",
       "notes": [
-        "内置技能全面拓展：新增做游戏、文档处理、浏览器与网页、文件处理、测试验证、打包发布，写代码等技能正文升级为详细步骤、避坑与检查清单，命中才注入。",
-        "插件可携带工具与主题：manifest 的 tools 供模型经现有 shell 调用，theme.accent 可切换主题色，插件页开关控制。"
-      ]
-    },
-    {
-      "version": "0.7.18",
-      "notes": [
-        "插件可携带常驻指令：插件包里的 prompt.md 装好后每轮自动生效，单聊、多代理对话、子代理与官方 CLI 引擎都适用；插件页有开关，修改 prompt.md 下一条消息生效。",
-        "没有 prompt.md 的插件保持仅预览；未安装插件时行为与此前一致。"
-      ]
-    },
-    {
-      "version": "0.7.17",
-      "notes": [
-        "运行时覆盖按规范修正：工作区 .codex-new/overrides.json 支持 systemPromptAppend、systemPromptAppendFile、permissionMode、rootEnabled、dangerBlocklist、pinnedSkills、skillBodyCap，字段可选、缺省保持原行为，文件需自行创建、应用不预置。",
-        "追加提示词同时作用于内置引擎、多代理对话、子代理与官方 CLI 引擎；固定技能始终注入，权限与 Root/Shizuku 拦截可由配置覆盖。"
+        "公告改为直接显示本版本说明，不再在线读取公告文件；每版第一次打开弹一次，菜单「本版公告」可随时重看。",
+        "生成更流畅：去掉最开始底部写入中/思考提示，写入文件批量刷新；生成中刷新降频去重，长回答不再拖慢生成后滑动。",
+        "对话里说「开启子代理协作」或「开启代理」自动打开子代理协作（关闭同理），本轮即生效。",
+        "子代理对话可见：子代理带主对话近况干活，生成中的话实时进协作记录页；协作页只在真变化时刷新，不再掉帧。",
+        "子代理死机自动重试：长时间无响应自动中止并单独重试（最多两次），工具卡住超时处理，不拖累其他子代理。"
       ]
     }
   ],
   "forceUpdate": false,
   "minVersionCode": 0,
-  "sha256": "80368c8688522d4f40a5455f5beb520766fcffb3532dbfd73f6fa85308fab06b"
+  "sha256": "b5e2f980a3024e3d3961a0c5d7d3709a58ee81cc86829e4f59152d44a3f8dee3"
 }
